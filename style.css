@@ -1,0 +1,136 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.to{
+    width: 100px;
+    margin-top: -30px;
+    margin-left: 40px;
+}
+
+
+.im{
+    display: flex;
+    gap: 15px;
+    font-size: 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.no{
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: bold;
+    color: black;
+}
+
+.i{
+    height: 26px;
+    margin-left: 20px;
+    border-radius: 30px;
+    border: none;
+    background-color: rgb(255, 208, 0);
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.i:hover{
+    background-color: rgb(168, 11, 11);
+    color: white;
+    transition: 0.5s;
+}
+
+
+
+
+
+.i2{
+    height: 26px;
+    margin-left: 20px;
+    border-radius: 30px;
+    border: none;
+    background-color: rgb(233, 233, 233);
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 50px;
+}
+
+
+.i2:hover{
+    background-color: rgb(153, 153, 153);
+    color: white;
+    transition: 0.5s;
+}
+
+
+.mo{
+    background-color: rgb(253, 182, 0);
+    font-weight: bold;
+    padding: 4px;
+    font-family: 'Noto Sans Arabic', sans-serif;
+}
+
+.nop{
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: bold;
+    color: black;
+    border-radius: 30px;
+    height: 20px;
+    padding: 2px;
+    padding-top: 7px;
+    background: rgb(253, 182, 0); 
+}
+
+
+.nop:hover{
+    color: white;
+    transition: 0.2s;
+}
+
+.too{
+    color: rgb(14, 90, 43);
+    font-family: Arial, Helvetica, sans-serif ;
+    font-weight: normal;
+    font-size: 20px;
+}
+
+
+.to2{
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif ;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+.for{
+    display: flex;
+}
+
+
+.com{
+    width: 350px;
+}
+
+
+.o{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    color: rgb(186, 186, 186);
+}
+
+.o:hover{
+    color: rgb(134, 134, 134);
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+
+.o1{
+    font-size: 37px;
+}
